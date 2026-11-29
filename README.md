@@ -2,13 +2,13 @@
 
 Extensión para **WhatsApp Web** que permite crear, personalizar y enviar stickers con sonido directamente desde tu navegador en Windows, Linux, macOS y navegadores móviles compatibles.
 
-> **Estado del proyecto:** Versión final publicada (`v1.2.0`). Los paquetes listos para instalar se encuentran disponibles de forma permanente en la sección [**Releases**](https://github.com/NicoTech25/sticker-sound-studio/releases).
+> **Estado del proyecto:** Versión final publicada (`v1.2.1`). Los paquetes listos para instalar se encuentran disponibles de forma permanente en la sección [**Releases**](https://github.com/NicoTech25/sticker-sound-studio/releases).
 
 ---
 
 ## 📦 Descargas disponibles
 
-Entrá a [**Releases (v1.2.0)**](https://github.com/NicoTech25/sticker-sound-studio/releases/latest) y bajá el paquete correspondiente a tu navegador:
+Entrá a [**Releases (v1.2.1)**](https://github.com/NicoTech25/sticker-sound-studio/releases/latest) y bajá el paquete correspondiente a tu navegador:
 
 | Plataforma / Navegador | Archivo a descargar | Formato |
 | :--- | :--- | :--- |
