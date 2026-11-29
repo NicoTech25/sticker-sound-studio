@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "صانع ملصقات بالصوت لواتساب",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "أنشئ ملصقات بالصوت من الفيديو أو GIF أو الصور وأرسلها من واتساب ويب. إضافة غير رسمية. © dev.luna.pe.",
+    "description": "Extension description"
+  }
+}

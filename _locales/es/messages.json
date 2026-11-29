@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Creador de stickers con sonido para WhatsApp",
+    "description": "Nombre de la extensión"
+  },
+  "appDesc": {
+    "message": "Crea stickers con sonido a partir de videos, GIF o imágenes y envíalos desde WhatsApp Web. Extensión no oficial. © dev.luna.pe.",
+    "description": "Descripción de la extensión"
+  }
+}

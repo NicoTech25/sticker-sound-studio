@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Pembuat stiker bersuara untuk WhatsApp",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Buat stiker bersuara dari video, GIF, atau gambar dan kirim dari WhatsApp Web. Ekstensi tidak resmi. © dev.luna.pe.",
+    "description": "Extension description"
+  }
+}

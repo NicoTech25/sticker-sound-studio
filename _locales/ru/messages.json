@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Стикеры со звуком для WhatsApp",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Создавайте стикеры со звуком из видео, GIF или картинок и отправляйте их в WhatsApp Web. Неофициальное расширение. © dev.luna.pe.",
+    "description": "Extension description"
+  }
+}
