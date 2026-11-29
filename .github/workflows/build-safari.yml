@@ -62,7 +62,7 @@ jobs:
         run: |
           xcodebuild \
             -project "build-xcode/Sticker Sound Studio/Sticker Sound Studio.xcodeproj" \
-            -scheme "Sticker Sound Studio (macOS)" \
+            -scheme "Sticker Sound Studio" \
             -configuration Release \
             -derivedDataPath build-output \
             CODE_SIGN_IDENTITY="-" \
