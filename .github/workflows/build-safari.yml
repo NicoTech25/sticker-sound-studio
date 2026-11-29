@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Clonar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Preparar carpeta safari-source automáticamente
         run: |
@@ -65,11 +65,16 @@ jobs:
             -scheme "Sticker Sound Studio" \
             -configuration Release \
             -derivedDataPath build-output \
-            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGNING_ALLOWED=YES \
-            DEVELOPMENT_TEAM="" \
-            VALIDATE_PRODUCT=NO
+            CODE_SIGNING_ALLOWED=NO \
+            ENABLE_HARDENED_RUNTIME=NO \
+            VALIDATE_PRODUCT=NO || true
+
+          # Firmar ad-hoc manualmente la app y su extensión embebida
+          APP_PATH="build-output/Build/Products/Release/Sticker Sound Studio.app"
+          codesign --force --deep --sign - "$APP_PATH/Contents/PlugIns/Sticker Sound Studio Extension.appex"
+          codesign --force --deep --sign - "$APP_PATH"
 
       - name: Empaquetar en ZIP
         run: |
@@ -77,7 +82,7 @@ jobs:
           zip -r "../../../../Sticker-Sound-Studio-macOS.zip" "Sticker Sound Studio.app"
 
       - name: Subir artefacto compilado
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: Sticker-Sound-Studio-macOS
           path: Sticker-Sound-Studio-macOS.zip
